@@ -1,104 +1,64 @@
 # Hi, I'm Baddula Yogeshwar 👋
 
-### Aspiring Data Analyst | Data Science Enthusiast
+### Aspiring Data Analyst | Python • SQL • Excel • Power BI
 
-🎓 B.Tech Computer Science Engineering – Data Science
+B.Tech Computer Science Engineering (Data Science) student focused on turning raw data into clear, useful insights. I build hands-on projects in data analysis, visualization, and machine learning, and I am continuously strengthening my skills through practical work.
 
-📍 Hyderabad, Telangana, India
-
-I am an aspiring Data Analyst and Data Science enthusiast interested in transforming raw data into meaningful insights using Python, SQL, Machine Learning, and Data Visualization.
-
-I enjoy building practical projects, exploring datasets, and developing analytical solutions to real-world problems.
-
----
-
-## 💻 Technical Skills
-
-- **Programming:** Python, Java, SQL
-- **Data Analysis:** Pandas, NumPy, Excel
-- **Visualization:** Power BI, Tableau, Matplotlib, Seaborn
-- **Machine Learning:** Scikit-learn, Regression, Classification, Clustering
-- **Tools:** VS Code, Jupyter Notebook, MySQL, Git, GitHub
+- 📍 Hyderabad, Telangana, India
+- 🎓 B.Tech CSE – Data Science
+- 🔎 Interested in Data Analyst, Business Intelligence, and entry-level Data Science roles
+- 🌱 Currently improving Python, SQL, Power BI, and analytical problem-solving
 
 ---
 
-## 🚀 Featured Projects
+## 🧰 Skills & Tools
 
-### 1. Customer Segmentation Using K-Means
-Customer segmentation using machine learning clustering techniques.
-
-[View Project](https://github.com/baddulayogeshwar/Customer_Segmentation_Using_KMeans)
-
-### 2. Sales Prediction
-Predictive modelling using machine learning algorithms.
-
-[View Project](https://github.com/baddulayogeshwar/CodeAlpha_Sales_Prediction)
-
-### 3. Iris Flower Classification
-Machine learning classification project using the Iris dataset.
-
-[View Project](https://github.com/baddulayogeshwar/Code_Alpha_Project_1)
-
-### 4. Unemployment Analysis
-Exploratory data analysis and visualization of unemployment trends.
-
-[View Project](https://github.com/baddulayogeshwar/CodeAlpha_Unemployment_Analysis)
-
-### 5. Live Web Artifact Analyzer
-A browser artifact analysis project focused on collecting and analyzing browser activity data.
-
-[View Project](https://github.com/baddulayogeshwar/Live_Web_Artifact_Analyzer)
+| Area | Technologies |
+|---|---|
+| Programming | Python, Java |
+| Data analysis | Pandas, NumPy, Excel |
+| Databases | SQL, MySQL |
+| Visualization | Power BI, Tableau, Matplotlib, Seaborn |
+| Machine learning | Scikit-learn, classification, regression, clustering |
+| Development tools | VS Code, Jupyter Notebook, Git, GitHub |
 
 ---
 
-## 📚 Currently Learning
+## 🚀 Selected Projects
 
-- Advanced Python
-- SQL for Data Analytics
-- Power BI Dashboard Development
-- Machine Learning
-- Real-world Data Science Projects
-
----
-
-## 🎯 Career Objective
-
-To start my career in Data Analytics or Data Science and contribute to data-driven business solutions while continuously improving my technical skills.
+| Project | What it demonstrates |
+|---|---|
+| [Customer Segmentation Using K-Means](https://github.com/baddulayogeshwar/Customer_Segmentation_Using_KMeans) | Customer grouping with clustering and a Streamlit application |
+| [Sales Prediction](https://github.com/baddulayogeshwar/CodeAlpha_Sales_Prediction) | Sales prediction using regression models |
+| [Unemployment Analysis](https://github.com/baddulayogeshwar/CodeAlpha_Unemployment_Analysis) | Exploratory analysis of unemployment trends in India |
+| [Iris Flower Classification](https://github.com/baddulayogeshwar/Code_Alpha_Project_1) | Multi-class classification using the Iris dataset |
+| [Live Web Artifact Analyzer](https://github.com/baddulayogeshwar/Live_Web_Artifact_Analyzer) | Browser-based URL and JavaScript risk analysis prototype |
 
 ---
 
-## 🤝 Connect With Me
+## 📌 What I Focus On
 
-- GitHub: https://github.com/baddulayogeshwar
-- LinkedIn: https://www.linkedin.com/in/yogeshwar-baddula/
-
-------
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=baddulayogeshwar&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=baddulayogeshwar&layout=compact&theme=tokyonight)
+- Cleaning, exploring, and analyzing structured datasets
+- Writing SQL queries to answer business questions
+- Building clear visualizations and dashboards
+- Applying machine learning methods to practical datasets
+- Documenting projects so others can understand and reproduce the work
 
 ---
 
-## 🧰 Tools & Technologies
+## 📊 GitHub Activity
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=baddulayogeshwar&show_icons=true&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=baddulayogeshwar&layout=compact&hide_border=true)
 
 ---
 
-## 🌐 Connect With Me
+## 🤝 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yogeshwar-baddula/)
+- [LinkedIn](https://www.linkedin.com/in/yogeshwar-baddula/)
+- [GitHub](https://github.com/baddulayogeshwar)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/baddulayogeshwar)
+---
 
-⭐ Thanks for visiting my profile!
+*Thanks for visiting. Feel free to explore my repositories and share feedback.*
