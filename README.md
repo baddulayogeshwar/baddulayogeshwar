@@ -21,6 +21,7 @@ I am a B.Tech Computer Science Engineering (Data Science) student building pract
 | Databases | SQL, MySQL |
 | Visualization | Power BI, Tableau, Matplotlib, Seaborn |
 | Machine learning | Scikit-learn, classification, regression, clustering |
+| App development | **Streamlit** – interactive data apps and machine-learning demo dashboards |
 | Dataset source | **Kaggle datasets** used for hands-on project practice |
 | Tools | VS Code, Jupyter Notebook, Git, GitHub |
 
