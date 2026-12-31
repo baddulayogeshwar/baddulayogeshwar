@@ -29,16 +29,16 @@ I am a B.Tech Computer Science Engineering (Data Science) student building pract
 
 ## 🚀 Projects
 
-I use datasets sourced from **Kaggle** for my project-based learning and practice. Each repository contains its own project details, implementation, and documentation.
+I use datasets sourced from **Kaggle** for my project-based learning and practice. Explore the source code and try the deployed applications using the live demo links.
 
-| Project | Skills demonstrated |
-|---|---|
-| [Retail Store Sales Data Cleaning Using Microsoft Excel](https://github.com/baddulayogeshwar/Retail-Store-Sales-Data-Cleaning-Using-Microsoft-Excel) | Microsoft Excel, data cleaning, missing-value checks, duplicate checks, text transformations, and sales-total validation using a Kaggle retail sales dataset |
-| [Customer Segmentation Using K-Means](https://github.com/baddulayogeshwar/Customer_Segmentation_Using_KMeans) | Python, Pandas, Scikit-learn, K-Means clustering, data visualization, and Streamlit |
-| [Sales Prediction](https://github.com/baddulayogeshwar/CodeAlpha_Sales_Prediction) | Python, exploratory data analysis, regression, and model comparison |
-| [Unemployment Analysis](https://github.com/baddulayogeshwar/CodeAlpha_Unemployment_Analysis) | Python, data analysis, and visualization |
-| [Iris Flower Classification](https://github.com/baddulayogeshwar/Code_Alpha_Project_1) | Python, classification, and model evaluation |
-| [Predictive Analytics – Customer Churn](https://github.com/baddulayogeshwar/Predictive_Analytics_Project) | Data preprocessing, classification models, model evaluation, and Streamlit |
+| Project | Skills demonstrated | Live Demo |
+|---|---|---|
+| [Retail Store Sales Data Cleaning Using Microsoft Excel](https://github.com/baddulayogeshwar/Retail-Store-Sales-Data-Cleaning-Using-Microsoft-Excel) | Microsoft Excel, data cleaning, missing-value checks, duplicate checks, text transformations, and sales-total validation using a Kaggle retail sales dataset | — |
+| [Customer Segmentation Using K-Means](https://github.com/baddulayogeshwar/Customer_Segmentation_Using_KMeans) | Python, Pandas, Scikit-learn, K-Means clustering, data visualization, and Streamlit | [Launch Streamlit App](https://customersegmentationusingkmeans-e3lu4cg9gmd4ssebbj4srx.streamlit.app/) |
+| [Sales Prediction](https://github.com/baddulayogeshwar/CodeAlpha_Sales_Prediction) | Python, exploratory data analysis, regression, and model comparison | — |
+| [Unemployment Analysis](https://github.com/baddulayogeshwar/CodeAlpha_Unemployment_Analysis) | Python, data analysis, and visualization | — |
+| [Iris Flower Classification](https://github.com/baddulayogeshwar/Code_Alpha_Project_1) | Python, classification, and model evaluation | — |
+| [Predictive Analytics – Customer Churn](https://github.com/baddulayogeshwar/Predictive_Analytics_Project) | Data preprocessing, classification models, model evaluation, and Streamlit | [Launch Streamlit App](https://predictiveanalyticsproject-4htrbkpmxss8ytllqiocux.streamlit.app/) |
 
 ---
 
