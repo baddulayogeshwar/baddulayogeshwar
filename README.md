@@ -1,53 +1,56 @@
 # Hi, I'm Baddula Yogeshwar 👋
 
-### Aspiring Data Analyst | Python • SQL • Excel • Power BI
+### Aspiring Data Analyst | Python • SQL • Microsoft Excel • Power BI
 
-B.Tech Computer Science Engineering (Data Science) student focused on turning raw data into clear, useful insights. I build hands-on projects in data analysis, visualization, and machine learning, and I am continuously strengthening my skills through practical work.
+I am a B.Tech Computer Science Engineering (Data Science) student building practical skills in data analytics, data visualization, and machine learning. I work on projects using datasets from **Kaggle**, practice cleaning and validating data with **Microsoft Excel**, and use Python and SQL to explore data and develop analytical solutions.
 
-- 📍 Hyderabad, Telangana, India
 - 🎓 B.Tech CSE – Data Science
-- 🔎 Interested in Data Analyst, Business Intelligence, and entry-level Data Science roles
-- 🌱 Currently improving Python, SQL, Excel, Power BI, and analytical problem-solving
+- 📍 Hyderabad, Telangana, India
+- 🎯 Career interests: Data Analyst, Business Intelligence, and entry-level Data Science roles
+- 🌱 Currently strengthening Python, SQL, Microsoft Excel, Power BI, and analytical problem-solving
 
 ---
 
 ## 🧰 Skills & Tools
 
-| Area | Technologies |
+| Area | Skills / Tools |
 |---|---|
 | Programming | Python, Java |
-| Data analysis | Microsoft Excel, Pandas, NumPy |
-| Excel skills | Data cleaning, TRIM, PROPER, UPPER, LOWER, IF, COUNTIF, COUNTBLANK, Text to Columns, Remove Duplicates, data validation |
+| Spreadsheet analysis | **Microsoft Excel**: data cleaning, sorting and filtering, TRIM, PROPER, UPPER, LOWER, IF, COUNTIF, COUNTBLANK, Text to Columns, Remove Duplicates, missing-value checks, and data validation |
+| Data analysis | Pandas, NumPy, exploratory data analysis |
 | Databases | SQL, MySQL |
 | Visualization | Power BI, Tableau, Matplotlib, Seaborn |
 | Machine learning | Scikit-learn, classification, regression, clustering |
-| Data sources | Kaggle datasets, CSV files |
-| Development tools | VS Code, Jupyter Notebook, Git, GitHub |
+| Dataset source | **Kaggle datasets** used for hands-on project practice |
+| Tools | VS Code, Jupyter Notebook, Git, GitHub |
 
 ---
 
-## 🚀 Selected Projects
+## 🚀 Projects
 
-| Project | What it demonstrates |
+I use datasets sourced from **Kaggle** for my project-based learning and practice. Each repository contains its own project details, implementation, and documentation.
+
+| Project | Skills demonstrated |
 |---|---|
-| [Retail Store Sales Data Cleaning Using Microsoft Excel](https://github.com/baddulayogeshwar/Retail-Store-Sales-Data-Cleaning-Using-Microsoft-Excel) | Excel-based data cleaning practice using a retail sales dataset sourced from Kaggle; missing-value checks, duplicate checks, text transformations, and sales-total validation |
-| [Customer Segmentation Using K-Means](https://github.com/baddulayogeshwar/Customer_Segmentation_Using_KMeans) | Customer grouping with clustering and a Streamlit application |
-| [Sales Prediction](https://github.com/baddulayogeshwar/CodeAlpha_Sales_Prediction) | Sales prediction using regression models |
-| [Unemployment Analysis](https://github.com/baddulayogeshwar/CodeAlpha_Unemployment_Analysis) | Exploratory analysis of unemployment trends in India |
-| [Iris Flower Classification](https://github.com/baddulayogeshwar/Code_Alpha_Project_1) | Multi-class classification using the Iris dataset |
-| [Live Web Artifact Analyzer](https://github.com/baddulayogeshwar/Live_Web_Artifact_Analyzer) | Browser-based URL and JavaScript risk analysis prototype |
+| [Retail Store Sales Data Cleaning Using Microsoft Excel](https://github.com/baddulayogeshwar/Retail-Store-Sales-Data-Cleaning-Using-Microsoft-Excel) | Microsoft Excel, data cleaning, missing-value checks, duplicate checks, text transformations, and sales-total validation using a Kaggle retail sales dataset |
+| [Customer Segmentation Using K-Means](https://github.com/baddulayogeshwar/Customer_Segmentation_Using_KMeans) | Python, Pandas, Scikit-learn, K-Means clustering, data visualization, and Streamlit |
+| [Sales Prediction](https://github.com/baddulayogeshwar/CodeAlpha_Sales_Prediction) | Python, exploratory data analysis, regression, and model comparison |
+| [Unemployment Analysis](https://github.com/baddulayogeshwar/CodeAlpha_Unemployment_Analysis) | Python, data analysis, and visualization |
+| [Iris Flower Classification](https://github.com/baddulayogeshwar/Code_Alpha_Project_1) | Python, classification, and model evaluation |
+| [Predictive Analytics – Customer Churn](https://github.com/baddulayogeshwar/Predictive_Analytics_Project) | Data preprocessing, classification models, model evaluation, and Streamlit |
 
 ---
 
-## 📌 What I Focus On
+## 📌 What I Practice
 
-- Cleaning, exploring, and analyzing structured datasets
-- Using Excel for data cleaning, validation, and spreadsheet analysis
-- Exploring public datasets from Kaggle for practical project work
-- Writing SQL queries to answer business questions
-- Building clear visualizations and dashboards
-- Applying machine learning methods to practical datasets
-- Documenting projects so others can understand and reproduce the work
+- Finding and working with public datasets from Kaggle
+- Cleaning and validating datasets using Microsoft Excel
+- Identifying missing values and checking duplicates
+- Exploring data and identifying useful patterns
+- Writing SQL queries for data analysis
+- Building visualizations and dashboards
+- Applying machine learning techniques to practical datasets
+- Documenting projects and maintaining code on GitHub
 
 ---
 
@@ -63,8 +66,8 @@ B.Tech Computer Science Engineering (Data Science) student focused on turning ra
 
 - [LinkedIn](https://www.linkedin.com/in/yogeshwar-baddula/)
 - [GitHub](https://github.com/baddulayogeshwar)
-- [Explore Kaggle Retail Store Sales datasets](https://www.kaggle.com/datasets?search=retail%20store%20sales)
+- [Explore Kaggle datasets](https://www.kaggle.com/datasets)
 
 ---
 
-*Thanks for visiting. Feel free to explore my repositories and share feedback.*
+*Thanks for visiting my profile. Feel free to explore my projects and share feedback.*
