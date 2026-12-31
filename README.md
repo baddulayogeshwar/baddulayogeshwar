@@ -54,11 +54,21 @@ I use datasets sourced from **Kaggle** for my project-based learning and practic
 
 ---
 
-## 📊 GitHub Activity
+## 📊 GitHub Activity & Learning
 
+### Microsoft Excel Practice
+- Practicing data cleaning on a Kaggle retail sales dataset.
+- Using Excel formulas and text functions to standardize values and audit missing data.
+- Applying Text to Columns and Remove Duplicates.
+- Validating calculated sales totals and documenting data-quality checks.
+- [View my Retail Store Sales Excel project](https://github.com/baddulayogeshwar/Retail-Store-Sales-Data-Cleaning-Using-Microsoft-Excel)
+
+### GitHub Contribution Statistics
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=baddulayogeshwar&show_icons=true&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=baddulayogeshwar&layout=compact&hide_border=true)
+
+*Note: GitHub's language statistics track programming languages in repository code; Microsoft Excel practice is highlighted separately above.*
 
 ---
 
